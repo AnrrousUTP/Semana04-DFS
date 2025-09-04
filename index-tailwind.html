@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Navbar -->
+    <nav class="bg-blue-600 p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <span class="text-white font-bold text-xl">Mi Landing Tailwind</span>
+            <div class="space-x-4">
+                <a href="#" class="text-white hover:underline">Inicio</a>
+                <a href="#" class="text-white hover:underline">Acerca</a>
+                <a href="#" class="text-white hover:underline">Contacto</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Grid -->
+    <div class="container mx-auto mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-lg shadow p-6 flex flex-col items-center">
+            <h2 class="text-lg font-semibold mb-2">Columna 1</h2>
+            <p class="text-gray-600">Contenido de la columna 1.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6 flex flex-col items-center">
+            <h2 class="text-lg font-semibold mb-2">Columna 2</h2>
+            <p class="text-gray-600">Contenido de la columna 2.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6 flex flex-col items-center">
+            <h2 class="text-lg font-semibold mb-2">Columna 3</h2>
+            <p class="text-gray-600">Contenido de la columna 3.</p>
+        </div>
+    </div>
+    <!-- Card de utilidades atómicas -->
+    <div class="container mx-auto mt-10 flex justify-center">
+        <div class="max-w-sm w-full bg-white rounded-xl shadow-lg p-6 flex flex-col items-center">
+            <h3 class="text-xl font-bold mb-2 text-blue-600">Card de Utilidades Atómicas</h3>
+            <p class="text-gray-700 mb-4">Esta card utiliza clases atómicas de Tailwind para estilos rápidos y responsivos.</p>
+            <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">Acción</button>
+        </div>
+    </div>
+    <!-- Tabla -->
+    <div class="container mx-auto mt-10">
+        <h3 class="text-lg font-semibold mb-4">Tabla de ejemplo</h3>
+        <div class="overflow-x-auto">
+            <table class="min-w-full bg-white rounded shadow">
+                <thead>
+                    <tr>
+                        <th class="px-4 py-2 border-b">#</th>
+                        <th class="px-4 py-2 border-b">Nombre</th>
+                        <th class="px-4 py-2 border-b">Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="px-4 py-2 border-b">1</td>
+                        <td class="px-4 py-2 border-b">Juan Pérez</td>
+                        <td class="px-4 py-2 border-b">juan@example.com</td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-2 border-b">2</td>
+                        <td class="px-4 py-2 border-b">María López</td>
+                        <td class="px-4 py-2 border-b">maria@example.com</td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-2 border-b">3</td>
+                        <td class="px-4 py-2 border-b">Carlos Ruiz</td>
+                        <td class="px-4 py-2 border-b">carlos@example.com</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
